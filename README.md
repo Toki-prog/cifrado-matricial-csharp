@@ -31,4 +31,4 @@ El algoritmo transforma texto plano en vectores numéricos y aplica operaciones 
 
 1. **Clona este repositorio:**
    ```bash
-   git clone [https://github.com/Toki-prog/cifrado-matricial-csharp.git](https://github.com/Toki-prog/cifrado-matricial-csharp.git)
+   git clone https://github.com/Toki-prog/cifrado-matricial-csharp.git
